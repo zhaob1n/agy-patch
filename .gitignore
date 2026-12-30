@@ -1,0 +1,4 @@
+# Binary backups of agy (hundreds of MB each) stay local only.
+backups/
+*.pyc
+__pycache__/
