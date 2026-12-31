@@ -1,6 +1,6 @@
 # agy 写盘问题与补丁
 
-状态（2026-12-31）：agy 1.6.6，已应用 WAL 补丁。脚本 `~/agy-patch/agy-patch.py`，备份 `~/agy-patch/backups/`，验证脚本 `~/agy-patch/verification/`。
+状态（2026-12-31）：agy 1.6.7，已应用 WAL 补丁。脚本 `~/agy-patch/agy-patch.py`，备份 `~/agy-patch/backups/`，验证脚本 `~/agy-patch/verification/`。
 
 ## 1. 两个写放大问题
 
@@ -51,6 +51,7 @@
 | 1.6.4 | `0xcf536b0` | `agy.orig-043f28fec0cb2dcf` | patched |
 | 1.6.5 | `0xce6cb10` | `agy.orig-effda63696d55f79` | patched |
 | 1.6.6 | `0xcf0b8f0` | `agy.orig-3684c5b1a287ba1e` | patched；sha `fd6064da1089b5a2a117`，原始 sha `3684c5b1a287ba1e8599` |
+| 1.6.7 | `0xcf6be70` | `agy.orig-aecc6f5f38c7b817` | patched；sha `985583a0776b267e`，原始 sha `aecc6f5f38c7b8176a3b` |
 
 `agy update` 后执行：
 
